@@ -1,0 +1,16 @@
+[project]
+name = "video-text-extractor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "torchvision",
+    "transformers",
+    "Pillow",
+    "numpy",
+    "paddleocr>=3.0.0",
+    "paddlepaddle",
+    "tqdm",
+]
